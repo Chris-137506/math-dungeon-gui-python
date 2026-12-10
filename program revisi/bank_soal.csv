@@ -1,0 +1,201 @@
+tingkat,pertanyaan,opsi_a,opsi_b,opsi_c,opsi_d,kunci,pembahasan
+Mudah,Hasil dari 48 + 36 ÷ 4 × 3 - 15 adalah...,45,60,72,81,B,"Kerjakan pembagian dan perkalian dahulu: 36 ÷ 4 × 3 = 27, lalu 48 + 27 - 15 = 60."
+Mudah,Nilai dari (-15) × 4 + 72 ÷ (-6) adalah...,-72,-48,-36,48,A,"(-15) × 4 = -60 dan 72 ÷ (-6) = -12, sehingga -60 + (-12) = -72."
+Mudah,"Bentuk pecahan biasa paling sederhana dari 0,375 adalah...",1/4,3/8,5/8,7/16,B,"0,375 = 375/1000. Bagi pembilang dan penyebut dengan 125 menghasilkan 3/8."
+Mudah,Hasil dari 3/4 + 5/6 - 1/2 adalah...,5/6,1,1 1/12,1 1/6,C,Samakan penyebut menjadi 12: (9 + 10 - 6)/12 = 13/12 = 1 1/12.
+Mudah,"Hasil dari 2,4 × 1,5 + 0,85 adalah...","3,85","4,25","4,45","4,65",C,"2,4 × 1,5 = 3,60. Dijumlahkan dengan 0,85 menjadi 4,45."
+Mudah,Harga sebuah jaket Rp240.000 mendapat diskon 30%. Harga yang harus dibayar adalah...,Rp144.000,Rp160.000,Rp168.000,Rp172.000,C,"Diskon = 30% × Rp240.000 = Rp72.000, maka harga bayar = Rp240.000 - Rp72.000 = Rp168.000."
+Mudah,Pedagang membeli barang Rp150.000 lalu menjualnya Rp180.000. Persentase keuntungannya adalah...,15%,20%,25%,30%,B,Untung = Rp30.000. Persentase untung = (30.000 / 150.000) × 100% = 20%.
+Mudah,"Jika 40% dari suatu bilangan adalah 92, maka bilangan tersebut adalah...",184,210,230,260,C,"40% × N = 92 -> N = 92 ÷ 0,4 = 230."
+Mudah,"Jika 4x - 9 = 23, maka nilai dari 2x + 5 adalah...",17,19,21,25,C,4x = 32 sehingga x = 8. Substitusi ke 2(8) + 5 = 21.
+Mudah,Penyelesaian dari persamaan linear 7x + 4 = 3x + 28 adalah...,4,5,6,8,C,7x - 3x = 28 - 4 -> 4x = 24 -> x = 6.
+Mudah,"Jika 3(2y - 5) = 21, maka nilai y adalah...",4,5,6,7,C,Bagi kedua ruas dengan 3: 2y - 5 = 7 -> 2y = 12 -> y = 6.
+Mudah,Jumlah tiga bilangan genap berurutan adalah 78. Bilangan terbesarnya adalah...,24,26,28,30,C,"Bilangan tengah = 78 ÷ 3 = 26, sehingga ketiga bilangan adalah 24, 26, dan 28."
+Mudah,"Perbandingan uang Ani dan Budi adalah 3 : 5. Jika jumlah uang mereka Rp160.000, selisihnya adalah...",Rp30.000,Rp40.000,Rp50.000,Rp60.000,B,Selisih = (5 - 3) / (3 + 5) × Rp160.000 = (2/8) × Rp160.000 = Rp40.000.
+Mudah,"Sebuah proyek selesai 24 hari oleh 15 pekerja. Agar selesai dalam 18 hari, dibutuhkan...",18 pekerja,20 pekerja,22 pekerja,24 pekerja,B,Perbandingan berbalik nilai: P = (24 × 15) ÷ 18 = 20 pekerja.
+Mudah,Jarak dua kota pada peta berskala 1 : 500.000 adalah 8 cm. Jarak sebenarnya adalah...,4 km,25 km,40 km,80 km,C,Jarak sebenarnya = 8 × 500.000 cm = 4.000.000 cm = 40 km.
+Mudah,Mobil menempuh 180 km dengan 12 liter bensin. Bensin yang diperlukan untuk jarak 270 km adalah...,15 liter,16 liter,18 liter,20 liter,C,"Perbandingan senilai: (270 / 180) × 12 = 1,5 × 12 = 18 liter."
+Mudah,Keliling persegi panjang dengan panjang 22 cm dan lebar 13 cm adalah...,35 cm,60 cm,70 cm,286 cm,C,K = 2 × (p + l) = 2 × (22 + 13) = 70 cm.
+Mudah,Luas persegi yang memiliki keliling 64 cm adalah...,128 cm²,196 cm²,256 cm²,512 cm²,C,"Panjang sisi = 64 ÷ 4 = 16 cm, sehingga Luas = 16² = 256 cm²."
+Mudah,Sebuah segitiga memiliki luas 108 cm² dan alas 18 cm. Tinggi segitiga tersebut adalah...,6 cm,9 cm,12 cm,15 cm,C,t = (2 × Luas) ÷ alas = (2 × 108) ÷ 18 = 12 cm.
+Mudah,Luas trapesium dengan sisi sejajar 12 cm dan 18 cm serta tinggi 10 cm adalah...,120 cm²,140 cm²,150 cm²,300 cm²,C,L = ½ × (a + b) × t = ½ × (12 + 18) × 10 = 150 cm².
+Mudah,Luas belah ketupat dengan panjang diagonal 16 cm dan 14 cm adalah...,96 cm²,112 cm²,128 cm²,224 cm²,B,L = ½ × d₁ × d₂ = ½ × 16 × 14 = 112 cm².
+Mudah,Keliling lingkaran yang berdiameter 28 cm (π = 22/7) adalah...,44 cm,66 cm,88 cm,176 cm,C,K = π × d = (22/7) × 28 = 88 cm.
+Mudah,Dua sudut saling berpelurus berukuran (3x + 15)° dan (2x + 15)°. Nilai x adalah...,20,25,30,35,C,Jumlah sudut berpelurus 180°: 5x + 30 = 180 -> 5x = 150 -> x = 30.
+Mudah,Besar sudut penyiku dari sudut 37° adalah...,43°,53°,63°,143°,B,"Jumlah dua sudut berpenyiku adalah 90°, maka penyikunya = 90° - 37° = 53°."
+Mudah,"Pada segitiga ABC, diketahui ∠A = 48° dan ∠B = 67°. Besar ∠C adalah...",55°,65°,75°,85°,B,"Jumlah sudut segitiga = 180°, sehingga ∠C = 180° - (48° + 67°) = 65°."
+Mudah,"Suku ke-15 dari barisan aritmetika 4, 9, 14, 19, ... adalah...",69,74,79,84,B,"a = 4, b = 5. U₁₅ = a + 14b = 4 + 14(5) = 74."
+Mudah,"Diketahui barisan aritmetika menurun: 85, 79, 73, 67, ... Suku ke-10 adalah...",25,31,37,43,B,"a = 85, b = -6. U₁₀ = 85 + 9(-6) = 85 - 54 = 31."
+Mudah,Jumlah 10 suku pertama deret aritmetika 3 + 7 + 11 + ... adalah...,190,200,210,220,C,S₁₀ = (10/2)(2(3) + 9(4)) = 5 × (6 + 36) = 210.
+Mudah,"Jika a = -3, b = 4, dan c = -2, maka nilai dari 2a² - 3b + c adalah...",2,4,6,8,B,2(-3)² - 3(4) + (-2) = 18 - 12 - 2 = 4.
+Mudah,Bak mandi terisi penuh dalam 40 menit dengan debit 15 liter/menit. Volume bak mandi adalah...,450 liter,500 liter,600 liter,750 liter,C,Volume = debit × waktu = 15 × 40 = 600 liter.
+Sedang,Akar-akar x² - 9x + 18 = 0 adalah x₁ dan x₂. Nilai dari x₁² + x₂² adalah...,36,45,54,63,B,x₁ + x₂ = 9 dan x₁·x₂ = 18. Maka x₁² + x₂² = 9² - 2(18) = 81 - 36 = 45.
+Sedang,"Jika salah satu akar persamaan kuadrat x² + px - 24 = 0 adalah 6, maka akar lainnya adalah...",-6,-4,4,8,B,"Hasil kali akar x₁·x₂ = c/a = -24. Karena x₁ = 6, maka x₂ = -24 ÷ 6 = -4."
+Sedang,Persamaan kuadrat 2x² - 8x + k = 0 mempunyai dua akar kembar. Nilai k adalah...,4,6,8,16,C,Syarat akar kembar D = 0: (-8)² - 4(2)(k) = 0 -> 64 - 8k = 0 -> k = 8.
+Sedang,Himpunan penyelesaian dari persamaan kuadrat 3x² - 11x - 4 = 0 adalah...,"{-4, 1/3}","{-1/3, 4}","{-3, 4}","{1/3, 4}",B,"Faktorkan menjadi (3x + 1)(x - 4) = 0, sehingga x = -1/3 atau x = 4."
+Sedang,Diketahui SPLDV: 4x + 3y = 26 dan 2x - y = 8. Nilai dari 3x + 2y adalah...,17,19,21,23,B,"Dari y = 2x - 8, substitusi ke 4x + 3(2x - 8) = 26 -> 10x = 50 -> x = 5, y = 2. Jadi 3(5) + 2(2) = 19."
+Sedang,"Harga 3 kg apel dan 2 kg jeruk Rp95.000, sedangkan 2 kg apel dan 3 kg jeruk Rp90.000. Harga 1 kg apel adalah...",Rp16.000,Rp19.000,Rp21.000,Rp23.000,C,Jumlahkan: 5a + 5j = 185.000 -> a + j = 37.000. Kurangi persamaan 1 & 2: a - j = 5.000 -> 2a = 42.000 -> a = Rp21.000.
+Sedang,Selisih dua bilangan adalah 9 dan jumlah keduanya 43. Hasil kali kedua bilangan tersebut adalah...,396,420,442,468,C,"a + b = 43 dan a - b = 9 -> 2a = 52 (a = 26, b = 17). Hasil kali = 26 × 17 = 442."
+Sedang,Diketahui sistem persamaan 5x - 2y = 14 dan 3x + 4y = 24. Nilai dari x - y adalah...,1,2,3,4,A,"Kalikan pers. 1 dengan 2: 10x - 4y = 28, jumlahkan dengan pers. 2 -> 13x = 52 (x = 4, y = 3). Jadi x - y = 1."
+Sedang,Nilai dari (2³ × 4²)² ÷ 8³ adalah...,16,32,64,128,B,(2³ × 2⁴)² ÷ (2³)³ = 2¹⁴ ÷ 2⁹ = 2⁵ = 32.
+Sedang,"Jika 5^(2x - 3) = 625, maka nilai x adalah...","2,5",3,"3,5",4,C,"625 = 5⁴, maka 2x - 3 = 4 -> 2x = 7 -> x = 3,5."
+Sedang,Bentuk sederhana dari (3√2 + √8) × √2 adalah...,8,10,12,14,B,"√8 = 2√2, sehingga (3√2 + 2√2) × √2 = 5√2 × √2 = 5 × 2 = 10."
+Sedang,Hasil dari √75 - √48 + √27 adalah...,2√3,3√3,4√3,5√3,C,5√3 - 4√3 + 3√3 = 4√3.
+Sedang,Bentuk rasional dari pecahan 12 / (√7 - √3) adalah...,2(√7 + √3),3(√7 + √3),4(√7 + √3),3(√7 - √3),B,Kalikan sekawan: 12(√7 + √3) / (7 - 3) = 12(√7 + √3) / 4 = 3(√7 + √3).
+Sedang,Suku ke-3 dan ke-6 barisan geometri berturut-turut adalah 16 dan 128. Suku pertamanya adalah...,2,4,8,12,B,"r³ = 128/16 = 8 -> r = 2. Karena U₃ = a·r² = 16, maka 4a = 16 -> a = 4."
+Sedang,Jumlah 5 suku pertama deret geometri 3 + 6 + 12 + ... adalah...,63,84,93,96,C,"a = 3, r = 2. S₅ = 3(2⁵ - 1)/(2 - 1) = 3 × 31 = 93."
+Sedang,Tali dipotong 5 bagian membentuk barisan geometri. Terpendek 4 cm dan terpanjang 64 cm. Panjang tali semula adalah...,112 cm,120 cm,124 cm,128 cm,C,U₅/U₁ = r⁴ = 64/4 = 16 -> r = 2. Panjang total S₅ = 4(2⁵ - 1)/(2 - 1) = 124 cm.
+Sedang,"Pada segitiga siku-siku ABC (siku-siku di B), panjang AB = 9 cm dan AC = 15 cm. Luas segitiga ABC adalah...",45 cm²,54 cm²,60 cm²,"67,5 cm²",B,BC = √(15² - 9²) = √144 = 12 cm. Luas = ½ × 9 × 12 = 54 cm².
+Sedang,Tangga sepanjang 13 m bersandar pada tembok dengan jarak kaki tangga ke tembok 5 m. Tinggi ujung tangga adalah...,8 m,10 m,11 m,12 m,D,Teorema Pythagoras: t = √(13² - 5²) = √(169 - 25) = √144 = 12 m.
+Sedang,Diagonal persegi panjang adalah 25 cm dan lebarnya 7 cm. Keliling persegi panjang tersebut adalah...,56 cm,60 cm,62 cm,64 cm,C,Panjang = √(25² - 7²) = √576 = 24 cm. Keliling = 2 × (24 + 7) = 62 cm.
+Sedang,"Volume balok berukuran panjang 12 cm, lebar 8 cm, dan tinggi 5 cm adalah...",360 cm³,420 cm³,480 cm³,540 cm³,C,V = p × l × t = 12 × 8 × 5 = 480 cm³.
+Sedang,Tabung berjari-jari 7 cm dan tinggi 10 cm (π = 22/7). Volume tabung tersebut adalah...,770 cm³,1.440 cm³,1.540 cm³,1.760 cm³,C,V = πr²t = (22/7) × 7 × 7 × 10 = 1.540 cm³.
+Sedang,Volume kerucut dengan jari-jari 6 cm dan tinggi 14 cm (π = 22/7) adalah...,480 cm³,528 cm³,616 cm³,1.584 cm³,B,V = (1/3)πr²t = (1/3) × (22/7) × 36 × 14 = 528 cm³.
+Sedang,Sebuah kubus mempunyai luas permukaan 294 cm². Volume kubus tersebut adalah...,216 cm³,343 cm³,512 cm³,729 cm³,B,6s² = 294 -> s² = 49 -> s = 7 cm. Volume = 7³ = 343 cm³.
+Sedang,Volume sebuah bola berjari-jari 3 cm dinyatakan dalam π adalah...,12π cm³,24π cm³,36π cm³,48π cm³,C,V = (4/3)πr³ = (4/3) × π × 27 = 36π cm³.
+Sedang,Dua dadu dilempar bersamaan sekali. Peluang muncul jumlah mata dadu 8 adalah...,1/9,5/36,1/6,7/36,B,"Pasangan berjumlah 8 ada 5: (2,6), (3,5), (4,4), (5,3), (6,2). Peluang = 5/36."
+Sedang,"Kantong berisi 6 kelereng merah, 5 biru, dan 4 kuning. Peluang terambil 1 kelereng bukan merah adalah...",2/5,3/5,1/3,2/3,B,Bukan merah = 5 + 4 = 9 dari total 15. Peluang = 9/15 = 3/5.
+Sedang,Tiga koin dilempar bersamaan sekali. Peluang munculnya tepat 2 gambar adalah...,1/8,1/4,3/8,1/2,C,"Ruang sampel 2³ = 8. Tepat 2 gambar: {GGA, GAG, AGG} = 3 kejadian -> peluang 3/8."
+Sedang,"Dari 40 siswa, 24 suka Matematika, 18 suka Fisika, dan 6 tidak suka keduanya. Yang suka keduanya ada...",6 siswa,8 siswa,10 siswa,12 siswa,B,40 = (24 + 18 - x) + 6 -> 40 = 48 - x -> x = 8 siswa.
+Sedang,"Persamaan garis lurus yang melalui titik (2, -3) dan bergradien 4 adalah...",y = 4x - 5,y = 4x - 11,y = 4x + 5,y = 4x + 11,B,y - (-3) = 4(x - 2) -> y + 3 = 4x - 8 -> y = 4x - 11.
+Sedang,Gradien garis yang tegak lurus terhadap garis 2x - 6y + 9 = 0 adalah...,-3,-1/3,1/3,3,A,Gradien garis awal m₁ = -2/(-6) = 1/3. Syarat tegak lurus m₁·m₂ = -1 -> m₂ = -3.
+Sulit,Nilai dari ²log 48 + ²log 4 - ²log 6 adalah...,4,5,6,8,B,²log((48 × 4) / 6) = ²log 32 = 5.
+Sulit,Nilai dari ³log 5 · ⁵log 81 adalah...,3,4,5,9,B,Sifat berantai: ³log 5 · ⁵log 81 = ³log 81 = ³log 3⁴ = 4.
+Sulit,"Jika ²log 3 = p dan ³log 5 = q, maka nilai dari ²log 15 adalah...",p + q,pq,p(1 + q),q(1 + p),C,²log 15 = ²log 3 + ²log 5 = ²log 3 + (²log 3 · ³log 5) = p + pq = p(1 + q).
+Sulit,Nilai x yang memenuhi persamaan logaritma ²log(3x - 2) = 4 adalah...,4,5,6,7,C,3x - 2 = 2⁴ = 16 -> 3x = 18 -> x = 6.
+Sulit,Nilai dari sin 45° · cos 45° + sin 30° · cos 60° adalah...,1/2,3/4,1,√2 / 2,B,(½√2)(½√2) + (½)(½) = 1/2 + 1/4 = 3/4.
+Sulit,Diketahui sin α = 5/13 untuk α sudut lancip. Nilai dari cos α + tan α adalah...,17/13,169/156,209/156,221/156,C,"Sisi samping = 12, maka cos α = 12/13 dan tan α = 5/12. Jumlahnya 12/13 + 5/12 = (144 + 65)/156 = 209/156."
+Sulit,Nilai dari (tan 60° - tan 30°) / (1 + tan 60° · tan 30°) adalah...,1/3 √3,1,√3,0,A,Identitas selisih tangen: tan(60° - 30°) = tan 30° = 1/3 √3.
+Sulit,"Jika cos 2x = 1/2 untuk 0° ≤ x ≤ 90°, maka nilai x adalah...",15°,30°,45°,60°,B,cos 2x = cos 60° -> 2x = 60° -> x = 30°.
+Sulit,Nilai dari limit lim(x→3) (x² - 9) / (x - 3) adalah...,0,3,6,9,C,Faktorkan (x - 3)(x + 3)/(x - 3) = x + 3 -> saat x→3 nilainya 3 + 3 = 6.
+Sulit,Nilai dari limit lim(x→2) (x² + 3x - 10) / (x² - 4) adalah...,5/4,7/4,2,3,B,[(x + 5)(x - 2)] / [(x - 2)(x + 2)] = (x + 5)/(x + 2) -> saat x→2 hasilnya 7/4.
+Sulit,Nilai dari limit tak hingga lim(x→∞) (6x² - 3x + 1) / (2x² + 5x - 7) adalah...,1,2,3,6,C,"Pangkat tertinggi pembilang dan penyebut sama (x²), maka hasilnya rasio koefisien 6/2 = 3."
+Sulit,Nilai dari limit lim(x→0) (√(9 + x) - 3) / x adalah...,1/3,1/6,1/9,3,B,Kalikan sekawan (√(9+x)+3): x / [x(√(9+x)+3)] -> saat x→0 nilainya 1 / (3 + 3) = 1/6.
+Sulit,Turunan pertama fungsi f(x) = 4x³ - 6x² + 5x - 9 adalah f'(x). Nilai f'(2) adalah...,21,25,29,35,C,f'(x) = 12x² - 12x + 5. Untuk x = 2: 12(4) - 12(2) + 5 = 48 - 24 + 5 = 29.
+Sulit,Diketahui f(x) = (3x - 2)². Nilai dari turunan pertama f'(1) adalah...,3,6,9,12,B,Aturan rantai: f'(x) = 2(3x - 2) · 3 = 6(3x - 2). Maka f'(1) = 6(1) = 6.
+Sulit,Gradien garis singgung kurva y = x³ - 4x + 1 di titik berabsis x = 2 adalah...,4,6,8,12,C,m = y' = 3x² - 4. Untuk x = 2: m = 3(4) - 4 = 8.
+Sulit,Nilai maksimum fungsi kuadrat f(x) = -2x² + 12x - 7 adalah...,7,9,11,15,C,f'(x) = -4x + 12 = 0 -> x = 3. f(3) = -2(9) + 12(3) - 7 = -18 + 36 - 7 = 11.
+Sulit,"Diketahui matriks A = [[6, 4], [2, 3]]. Determinan matriks A adalah...",8,10,14,26,B,det(A) = (6 × 3) - (4 × 2) = 18 - 8 = 10.
+Sulit,"Matriks B = [[x + 1, 3], [4, x]] merupakan matriks singular. Jumlah semua nilai x yang mungkin adalah...",-2,-1,1,4,B,x(x + 1) - 12 = 0 -> x² + x - 12 = 0. Jumlah akar x₁ + x₂ = -b/a = -1.
+Sulit,"Invers dari matriks P = [[4, 3], [5, 4]] adalah P⁻¹. Jumlah keempat elemen pada P⁻¹ adalah...",-1,0,1,2,B,"det(P) = 16 - 15 = 1, P⁻¹ = [[4, -3], [-5, 4]]. Jumlah elemen = 4 - 3 - 5 + 4 = 0."
+Sulit,"Diketahui A = [[2, 1], [0, 3]] dan B = [[1, -2], [4, 5]]. Determinan dari matriks (A · B) adalah...",54,66,78,84,C,det(A) = 6 dan det(B) = 5 - (-8) = 13. Maka det(A·B) = 6 × 13 = 78.
+Mudah,"Nilai 125% dari 240 adalah...",280,290,300,320,C,"125% = 1,25, sehingga 1,25 × 240 = 300."
+Mudah,"Kelipatan persekutuan terkecil dari 18 dan 24 adalah...",36,48,72,144,C,"18 = 2 × 3² dan 24 = 2³ × 3, sehingga KPK = 2³ × 3² = 72."
+Mudah,"Rata-rata dari 68, 72, 75, dan 85 adalah...",72,74,75,76,C,"Jumlah data = 300. Rata-rata = 300 ÷ 4 = 75."
+Mudah,"Perbandingan uang Rina dan Sari adalah 2 : 3. Jika jumlah uang mereka Rp250.000, uang Sari adalah...",Rp100.000,Rp125.000,Rp150.000,Rp175.000,C,"Uang Sari = 3/(2 + 3) × Rp250.000 = Rp150.000."
+Mudah,"Persegi panjang berkeliling 54 cm memiliki panjang 16 cm. Luasnya adalah...",160 cm²,168 cm²,176 cm²,180 cm²,C,"Panjang + lebar = 54 ÷ 2 = 27, jadi lebar = 11 cm. Luas = 16 × 11 = 176 cm²."
+Mudah,"Hasil dari 3/5 + 1/4 adalah...",13/20,17/20,19/20,1,B,"Samakan penyebut menjadi 20: 3/5 + 1/4 = 12/20 + 5/20 = 17/20."
+Mudah,"Penyelesaian dari 5x + 7 = 42 adalah...",5,6,7,8,C,"5x = 42 - 7 = 35, sehingga x = 7."
+Mudah,"Nilai dari 3³ + 2⁴ adalah...",39,41,43,45,C,"3³ = 27 dan 2⁴ = 16, sehingga jumlahnya 43."
+Mudah,"Mobil melaju dengan kecepatan 60 km/jam selama 2,5 jam. Jarak yang ditempuh adalah...",120 km,150 km,180 km,210 km,B,"Jarak = kecepatan × waktu = 60 × 2,5 = 150 km."
+Mudah,"Sebuah persegi memiliki sisi 12 cm. Kelilingnya adalah...",36 cm,42 cm,48 cm,144 cm,C,"Keliling persegi = 4 × sisi = 4 × 12 = 48 cm."
+Sedang,"Suku ke-20 dari barisan aritmetika 7, 12, 17, 22, ... adalah...",92,97,102,107,C,"a = 7 dan beda = 5. U₂₀ = 7 + 19 × 5 = 102."
+Sedang,"Diketahui 3x + 2y = 16 dan x - y = 2. Nilai 2x + y adalah...",8,9,10,12,C,"Dari x = y + 2: 3(y + 2) + 2y = 16, sehingga y = 2 dan x = 4. Jadi 2x + y = 10."
+Sedang,"Hasil kali akar-akar persamaan 2x² - 5x - 3 = 0 adalah...",-5/2,-3/2,3/2,5/2,B,"Hasil kali akar persamaan kuadrat ax² + bx + c = 0 adalah c/a = -3/2."
+Sedang,"Harga barang Rp200.000 naik 15%. Harga setelah kenaikan adalah...",Rp215.000,Rp220.000,Rp230.000,Rp240.000,C,"Kenaikan = 15% × Rp200.000 = Rp30.000, sehingga harga baru Rp230.000."
+Sedang,"Segitiga siku-siku memiliki sisi siku-siku 9 cm dan 12 cm. Luasnya adalah...",45 cm²,48 cm²,54 cm²,60 cm²,C,"Luas = 1/2 × 9 × 12 = 54 cm²."
+Sedang,"Penyelesaian dari 4(2x - 3) = 5x + 9 adalah...",5,6,7,8,C,"8x - 12 = 5x + 9, sehingga 3x = 21 dan x = 7."
+Sedang,"Kantong berisi 2 bola merah, 3 bola biru, dan 5 bola hijau. Peluang mengambil bola biru atau hijau adalah...",1/2,3/5,4/5,9/10,C,"Ada 3 + 5 = 8 bola biru atau hijau dari 10 bola, sehingga peluangnya 8/10 = 4/5."
+Sedang,"Nilai dari 3√12 - √27 adalah...",2√3,3√3,4√3,5√3,B,"√12 = 2√3 dan √27 = 3√3. Jadi 3(2√3) - 3√3 = 3√3."
+Sedang,"Volume tabung berjari-jari 3 cm dan tinggi 14 cm (π = 22/7) adalah...",198 cm³,297 cm³,396 cm³,594 cm³,C,"V = πr²t = (22/7) × 3² × 14 = 396 cm³."
+Sedang,"Enam pekerja menyelesaikan pekerjaan dalam 15 hari. Jika pekerjanya menjadi 10 orang dengan kemampuan sama, pekerjaan selesai dalam...",7 hari,8 hari,9 hari,10 hari,C,"Banyak pekerja dan waktu berbanding terbalik: (6 × 15) ÷ 10 = 9 hari."
+Sulit,"Nilai dari ²log 64 + ²log (1/8) adalah...",2,3,4,5,B,"²log 64 = 6 dan ²log (1/8) = -3, sehingga jumlahnya 3."
+Sulit,"Jika akar-akar x² - 7x + 10 = 0 adalah a dan b, nilai a² + b² adalah...",19,25,29,35,C,"a + b = 7 dan ab = 10. Maka a² + b² = (a + b)² - 2ab = 49 - 20 = 29."
+Sulit,"Jika tan θ = 3/4 untuk θ sudut lancip, nilai sin θ + cos θ adalah...",1,6/5,7/5,3/2,C,"Segitiga 3-4-5 memberi sin θ = 3/5 dan cos θ = 4/5, sehingga jumlahnya 7/5."
+Sulit,"Turunan f(x) = 5x⁴ - 3x² + 2 adalah f'(x). Nilai f'(1) adalah...",8,10,12,14,D,"f'(x) = 20x³ - 6x, sehingga f'(1) = 20 - 6 = 14."
+Sulit,"Nilai integral tentu ∫₀¹ (6x² - 4x + 1) dx adalah...",0,1,2,3,B,"Anti-turunan adalah 2x³ - 2x² + x. Nilai dari 0 sampai 1 adalah 2 - 2 + 1 = 1."
+Sulit,"Determinan matriks [[3, 2], [5, 4]] adalah...",-2,2,12,22,B,"Determinan = (3 × 4) - (2 × 5) = 12 - 10 = 2."
+Sulit,"Jumlah 4 suku pertama deret geometri 5 + 15 + 45 + ... adalah...",180,190,195,200,D,"a = 5 dan r = 3. Jumlahnya = 5 + 15 + 45 + 135 = 200."
+Sulit,"Nilai limit lim(x→2) (x² - 4)/(x - 2) adalah...",2,3,4,5,C,"Faktorkan x² - 4 = (x - 2)(x + 2), sehingga limitnya adalah 2 + 2 = 4."
+Sulit,"Nilai maksimum fungsi f(x) = -x² + 8x - 10 adalah...",4,5,6,7,C,"Titik puncak berada di x = -b/(2a) = 4. Nilai maksimum f(4) = -16 + 32 - 10 = 6."
+Sulit,"Banyak cara memilih 2 orang dari 8 orang adalah...",16,24,28,32,C,"Kombinasi 8 pilih 2 = 8 × 7 ÷ 2 = 28 cara."
+Mudah,"Hasil dari 56 ÷ 7 + 6 × 3 adalah...",24,25,26,27,C,"Kerjakan pembagian dan perkalian lebih dahulu: 56 ÷ 7 + 6 × 3 = 8 + 18 = 26."
+Mudah,"Hasil dari 7/8 - 1/4 adalah...",3/8,5/8,1/2,3/4,B,"Samakan penyebut: 7/8 - 2/8 = 5/8."
+Mudah,"Nilai 35% dari 400 adalah...",120,130,140,150,C,"35% × 400 = 0,35 × 400 = 140."
+Mudah,"Harga barang Rp480.000 mendapat diskon 25%. Harga setelah diskon adalah...",Rp340.000,Rp350.000,Rp360.000,Rp380.000,C,"Diskon = 25% × Rp480.000 = Rp120.000, sehingga harga akhir Rp360.000."
+Mudah,"Perbandingan dua bilangan adalah 4 : 7. Jika jumlahnya 330, bilangan yang lebih kecil adalah...",110,120,130,140,B,"Jumlah bagian = 4 + 7 = 11. Bilangan kecil = 4/11 × 330 = 120."
+Mudah,"Rata-rata dari 12, 15, 18, dan 15 adalah...",14,15,16,17,B,"Jumlahnya 60, sehingga rata-rata = 60 ÷ 4 = 15."
+Mudah,"Jumlah empat bilangan ganjil berurutan adalah 64. Bilangan terbesarnya adalah...",17,19,21,23,B,"Bilangan-bilangannya 13, 15, 17, dan 19 karena jumlahnya 64."
+Mudah,"Jika 3x + 11 = 32, nilai x adalah...",5,6,7,8,C,"3x = 32 - 11 = 21, sehingga x = 7."
+Mudah,"Penyelesaian dari 5(x - 2) = 35 adalah...",7,8,9,10,C,"x - 2 = 7, sehingga x = 9."
+Mudah,"Nilai dari 2⁵ × 2³ adalah...",128,192,256,512,C,"Gunakan aturan pangkat: 2⁵ × 2³ = 2⁸ = 256."
+Mudah,"Sebuah persegi memiliki keliling 72 cm. Luasnya adalah...",288 cm²,306 cm²,324 cm²,342 cm²,C,"Sisinya 72 ÷ 4 = 18 cm. Luas = 18² = 324 cm²."
+Mudah,"Panjang 3,2 km sama dengan...",320 m,3.200 m,32.000 m,320.000 m,B,"1 km = 1.000 m, sehingga 3,2 km = 3.200 m."
+Mudah,"Dua jam 45 menit sama dengan...",145 menit,155 menit,165 menit,175 menit,C,"2 jam = 120 menit. Jadi 120 + 45 = 165 menit."
+Mudah,"Luas persegi panjang dengan panjang 18 cm dan lebar 7 cm adalah...",112 cm²,120 cm²,126 cm²,136 cm²,C,"Luas = panjang × lebar = 18 × 7 = 126 cm²."
+Mudah,"Luas segitiga dengan alas 14 cm dan tinggi 9 cm adalah...",54 cm²,60 cm²,63 cm²,72 cm²,C,"Luas = 1/2 × 14 × 9 = 63 cm²."
+Mudah,"Nilai 2/3 dari 45 adalah...",25,30,35,40,B,"2/3 × 45 = 2 × 15 = 30."
+Mudah,"Seperlima dari 85 adalah...",15,16,17,18,C,"85 ÷ 5 = 17."
+Mudah,"Harga 5 buku tulis adalah Rp40.000. Harga 8 buku tulis yang sama adalah...",Rp56.000,Rp60.000,Rp64.000,Rp68.000,C,"Harga satu buku Rp40.000 ÷ 5 = Rp8.000. Harga 8 buku = Rp64.000."
+Mudah,"Bilangan berikutnya pada pola 3, 6, 9, 12, ... adalah...",14,15,16,18,B,"Pola bertambah 3 setiap langkah, sehingga bilangan berikutnya 12 + 3 = 15."
+Mudah,"KPK dari 8 dan 12 adalah...",12,16,20,24,D,"Kelipatan 8 adalah 8, 16, 24, ... dan kelipatan 12 adalah 12, 24, ... sehingga KPK = 24."
+Mudah,"FPB dari 48 dan 72 adalah...",12,18,24,36,C,"Faktor terbesar yang membagi 48 dan 72 adalah 24."
+Mudah,"Bentuk paling sederhana dari 10/15 adalah...",1/2,2/3,3/5,5/6,B,"Pembilang dan penyebut dibagi 5: 10/15 = 2/3."
+Mudah,"Bentuk pecahan campuran dari 2,75 adalah...",2 1/2,2 2/3,2 3/4,3 1/4,C,"0,75 = 3/4, sehingga 2,75 = 2 3/4."
+Mudah,"Nilai 3/8 dari 64 adalah...",20,22,24,26,C,"3/8 × 64 = 3 × 8 = 24."
+Mudah,"Nilai dari 9² - 5² adalah...",46,54,56,66,C,"9² - 5² = 81 - 25 = 56."
+Mudah,"Tujuh lusin telur berjumlah...",72,78,84,96,C,"Satu lusin berisi 12, sehingga 7 × 12 = 84 telur."
+Mudah,"Tiga kotak masing-masing berisi 24 pensil. Jumlah seluruh pensil adalah...",60,68,72,80,C,"Jumlah pensil = 3 × 24 = 72."
+Mudah,"Dua sudut segitiga adalah 50° dan 60°. Sudut ketiganya adalah...",60°,70°,80°,90°,B,"Jumlah sudut segitiga 180°, sehingga sudut ketiga = 180° - 50° - 60° = 70°."
+Mudah,"Perbandingan tepung dan gula adalah 5 : 2. Jika digunakan 15 cangkir tepung, gula yang diperlukan adalah...",4 cangkir,5 cangkir,6 cangkir,7 cangkir,C,"Faktor pengali perbandingan = 15 ÷ 5 = 3, sehingga gula = 2 × 3 = 6 cangkir."
+Mudah,"Median dari data 4, 8, 10, 12, 16 adalah...",8,9,10,11,C,"Data sudah berurutan dan nilai tengahnya adalah 10."
+Sedang,"Diketahui 2x + 3y = 17 dan x + y = 7. Nilai x - y adalah...",-1,0,1,2,C,"Dari x + y = 7 diperoleh x = 7 - y. Substitusi memberi y = 3 dan x = 4, sehingga x - y = 1."
+Sedang,"Jumlah akar-akar persamaan 2x² - 7x + 3 = 0 adalah...",1,2,3,7/2,D,"Jumlah akar = -b/a = 7/2."
+Sedang,"Akar positif dari persamaan (x - 3)(x + 4) = 0 adalah...",-4,0,3,4,C,"Akar-akarnya x = 3 dan x = -4, sehingga akar positifnya 3."
+Sedang,"Jika 3ˣ = 81, nilai x adalah...",2,3,4,5,C,"81 = 3⁴, sehingga x = 4."
+Sedang,"Bentuk sederhana dari √50 + √8 adalah...",5√2,6√2,7√2,8√2,C,"√50 = 5√2 dan √8 = 2√2, sehingga jumlahnya 7√2."
+Sedang,"Kendaraan melaju 80 km/jam selama 2,5 jam. Jarak yang ditempuh adalah...",180 km,190 km,200 km,220 km,C,"Jarak = kecepatan × waktu = 80 × 2,5 = 200 km."
+Sedang,"Tiga pekerja menyelesaikan pekerjaan dalam 20 hari. Dengan kemampuan sama, lima pekerja menyelesaikannya dalam...",10 hari,12 hari,15 hari,18 hari,B,"Waktu berbanding terbalik dengan jumlah pekerja: 3 × 20 ÷ 5 = 12 hari."
+Sedang,"Sebuah kantong berisi 4 bola merah dan 6 bola biru. Peluang mengambil bola biru adalah...",1/2,3/5,2/3,4/5,B,"Peluang = 6/(4 + 6) = 6/10 = 3/5."
+Sedang,"Rata-rata dari data 4, 6, 8, 10, dan 12 adalah...",7,8,9,10,B,"Jumlah data = 40 dan banyak data = 5, jadi rata-rata = 40 ÷ 5 = 8."
+Sedang,"Perbandingan sudut-sudut segitiga adalah 2 : 3 : 4. Sudut terbesarnya adalah...",60°,70°,80°,90°,C,"Jumlah bagian 9, jadi tiap bagian 180° ÷ 9 = 20°. Sudut terbesar = 4 × 20° = 80°."
+Sedang,"Keliling lingkaran dengan diameter 14 cm (π = 22/7) adalah...",22 cm,33 cm,44 cm,55 cm,C,"Keliling = πd = (22/7) × 14 = 44 cm."
+Sedang,"Luas setengah lingkaran berjari-jari 7 cm (π = 22/7) adalah...",66 cm²,77 cm²,88 cm²,154 cm²,B,"Luas setengah lingkaran = 1/2 × π × 7² = 77 cm²."
+Sedang,"Luas trapesium dengan sisi sejajar 10 cm dan 16 cm serta tinggi 8 cm adalah...",96 cm²,100 cm²,104 cm²,108 cm²,C,"Luas = 1/2 × (10 + 16) × 8 = 104 cm²."
+Sedang,"Luas permukaan balok berukuran 3 cm × 4 cm × 5 cm adalah...",84 cm²,90 cm²,94 cm²,100 cm²,C,"Luas permukaan = 2(3 × 4 + 3 × 5 + 4 × 5) = 94 cm²."
+Sedang,"Volume kubus dengan panjang rusuk 8 cm adalah...",256 cm³,384 cm³,512 cm³,640 cm³,C,"Volume = 8³ = 512 cm³."
+Sedang,"Penyelesaian pertidaksamaan 3x - 5 < 10 adalah...",x < 3,x < 5,x > 5,x > 3,B,"3x < 15, sehingga x < 5."
+Sedang,"Persamaan garis bergradien -2 yang melalui titik (1, 4) adalah...",y = -2x + 2,y = -2x + 4,y = -2x + 6,y = 2x + 2,C,"Gunakan y - 4 = -2(x - 1), sehingga y = -2x + 6."
+Sedang,"Jumlah empat bilangan bulat berurutan adalah 86. Bilangan terbesarnya adalah...",21,22,23,24,C,"Bilangan-bilangannya 20, 21, 22, dan 23; jumlahnya 86."
+Sedang,"Suku ke-12 barisan aritmetika 5, 9, 13, 17, ... adalah...",45,47,49,51,C,"a = 5 dan beda = 4. U₁₂ = 5 + 11 × 4 = 49."
+Sedang,"Suku ke-5 barisan geometri 2, 6, 18, ... adalah...",54,108,162,243,C,"a = 2 dan r = 3. U₅ = 2 × 3⁴ = 162."
+Sedang,"Jumlah empat suku pertama deret 3 + 6 + 12 + ... adalah...",39,42,45,48,C,"Jumlahnya = 3 + 6 + 12 + 24 = 45."
+Sedang,"Segitiga siku-siku memiliki sisi siku-siku 8 cm dan 15 cm. Panjang hipotenusanya adalah...",15 cm,16 cm,17 cm,18 cm,C,"Hipotenusa = √(8² + 15²) = √289 = 17 cm."
+Sedang,"Dua segitiga sebangun memiliki sisi bersesuaian 3 cm dan 5 cm. Jika sisi lain pada segitiga pertama 9 cm, sisi bersesuaiannya adalah...",12 cm,14 cm,15 cm,18 cm,C,"Faktor skala = 5/3, sehingga sisi bersesuaian = 9 × 5/3 = 15 cm."
+Sedang,"Nilai 12% dari 250 adalah...",25,30,35,40,B,"12% × 250 = 0,12 × 250 = 30."
+Sedang,"Harga 4 buku adalah Rp28.000. Harga 7 buku yang sama adalah...",Rp42.000,Rp45.000,Rp49.000,Rp56.000,C,"Harga satu buku Rp7.000, sehingga 7 buku berharga Rp49.000."
+Sedang,"Dua dadu dilempar bersamaan. Peluang jumlah mata dadu sama dengan 9 adalah...",1/12,1/9,1/6,1/4,B,"Ada 4 pasangan berjumlah 9 dari 36 kemungkinan, jadi peluangnya 4/36 = 1/9."
+Sedang,"Nilai minimum fungsi f(x) = x² - 6x + 5 adalah...",-5,-4,-3,4,B,"Titik puncak berada di x = 3. Nilai minimum f(3) = 9 - 18 + 5 = -4."
+Sedang,"Pada peta berskala 1 : 250.000, jarak dua tempat adalah 6 cm. Jarak sebenarnya adalah...",10 km,12 km,15 km,18 km,C,"Jarak sebenarnya = 6 × 250.000 cm = 1.500.000 cm = 15 km."
+Sedang,"Modal Rp500.000 mendapat bunga tunggal 8% per tahun selama 2 tahun. Besar bunganya adalah...",Rp60.000,Rp70.000,Rp80.000,Rp90.000,C,"Bunga = 500.000 × 8% × 2 = Rp80.000."
+Sedang,"Bentuk paling sederhana dari perbandingan 84 : 126 adalah...",2 : 3,3 : 4,4 : 5,5 : 6,A,"FPB dari 84 dan 126 adalah 42. Membagi keduanya dengan 42 menghasilkan 2 : 3."
+Sulit,"Nilai dari ³log 81 + ³log (1/9) adalah...",1,2,3,4,B,"³log 81 = 4 dan ³log (1/9) = -2, sehingga jumlahnya 2."
+Sulit,"Nilai dari ²log 12 + ²log 6 - ²log 9 adalah...",1,2,3,4,C,"Gabungkan logaritma: ²log(12 × 6 ÷ 9) = ²log 8 = 3."
+Sulit,"Jika 2^(x + 1) = 32, nilai x adalah...",2,3,4,5,C,"32 = 2⁵, sehingga x + 1 = 5 dan x = 4."
+Sulit,"Akar-akar persamaan x² - 4x + 1 = 0 adalah a dan b. Nilai a² + b² adalah...",10,12,14,16,C,"a + b = 4 dan ab = 1. Maka a² + b² = 4² - 2(1) = 14."
+Sulit,"Akar-akar persamaan x² - 6x + 5 = 0 adalah a dan b. Nilai a³ + b³ adalah...",90,110,126,150,C,"a + b = 6 dan ab = 5. a³ + b³ = (a + b)³ - 3ab(a + b) = 216 - 90 = 126."
+Sulit,"Jumlah 7 suku pertama deret aritmetika 4 + 7 + 10 + ... adalah...",84,91,98,105,B,"a = 4 dan beda = 3. S₇ = 7/2 × (2 × 4 + 6 × 3) = 91."
+Sulit,"Jumlah 6 suku pertama deret geometri 2 + 6 + 18 + ... adalah...",364,486,728,729,C,"a = 2 dan r = 3. S₆ = 2(3⁶ - 1)/(3 - 1) = 728."
+Sulit,"Nilai dari sin 75° × sin 15° adalah...",1/4,1/2,√2/2,1,A,"sin A sin B = (cos(A - B) - cos(A + B))/2, sehingga hasilnya (cos 60° - cos 90°)/2 = 1/4."
+Sulit,"Nilai dari (tan 45° + tan 30°)/(1 - tan 45° × tan 30°) adalah...",√3,2,2 + √3,3 + √3,C,"Rumus jumlah tangen menghasilkan tan 75° = 2 + √3."
+Sulit,"Nilai limit lim(x→1) (x³ - 1)/(x² - 1) adalah...",1,3/2,2,3,B,"Faktorkan menjadi (x - 1)(x² + x + 1)/[(x - 1)(x + 1)]. Substitusi x = 1 memberi 3/2."
+Sulit,"Nilai limit lim(x→∞) (5x² - 2x + 1)/(x² + 3x - 4) adalah...",2,3,4,5,D,"Pangkat tertinggi sama, sehingga limitnya adalah perbandingan koefisien x², yaitu 5/1 = 5."
+Sulit,"Jika f(x) = 3x⁴ - 2x³ + 5x, nilai f'(2) adalah...",65,71,77,83,C,"f'(x) = 12x³ - 6x² + 5, sehingga f'(2) = 96 - 24 + 5 = 77."
+Sulit,"Turunan f(x) = (x² + 1)(x - 3) pada x = 2 adalah...",-1,0,1,2,C,"f'(x) = 2x(x - 3) + (x² + 1). Substitusi x = 2 menghasilkan -4 + 5 = 1."
+Sulit,"Nilai maksimum fungsi f(x) = -3x² + 12x - 5 adalah...",5,6,7,8,C,"Titik puncak berada di x = 2. Nilai maksimum f(2) = -12 + 24 - 5 = 7."
+Sulit,"Nilai integral tentu ∫₀² (3x² + 2x) dx adalah...",8,10,12,14,C,"Anti-turunan adalah x³ + x². Nilai dari 0 sampai 2 adalah 8 + 4 = 12."
+Sulit,"Determinan matriks [[1, 2, 3], [0, 1, 4], [5, 6, 0]] adalah...",-1,0,1,2,C,"Ekspansi baris pertama memberi 1(0 - 24) - 2(0 - 20) + 3(0 - 5) = 1."
+Sulit,"Matriks [[x, 2], [3, x]] singular. Jumlah semua nilai x yang memenuhi adalah...",-6,0,3,6,B,"Determinan x² - 6 harus 0, sehingga akarnya √6 dan -√6. Jumlahnya 0."
+Sulit,"Dalam kantong terdapat 5 bola merah dan 3 bola biru. Peluang mengambil 2 bola merah sekaligus tanpa pengembalian adalah...",5/14,3/8,1/2,5/8,A,"Peluang = (5/8) × (4/7) = 20/56 = 5/14."
+Sulit,"Dua dadu dilempar. Jika diketahui sedikitnya satu dadu menunjukkan 3, peluang jumlah mata dadu 8 adalah...",1/6,2/11,1/5,1/4,B,"Ada 11 hasil dengan sedikitnya satu angka 3. Yang jumlahnya 8 adalah (3,5) dan (5,3), jadi peluangnya 2/11."
+Sulit,"Banyak susunan berbeda dari huruf-huruf pada kata MATEMATIKA adalah...",75.600,100.800,151.200,302.400,C,"Ada 10 huruf dengan A muncul 3 kali, M 2 kali, dan T 2 kali. Banyak susunan = 10!/(3! × 2! × 2!) = 151.200."
+Sulit,"Banyak cara memilih 3 orang dari 10 orang adalah...",84,100,120,720,C,"Kombinasi 10 pilih 3 = 10 × 9 × 8 ÷ (3 × 2 × 1) = 120."
+Sulit,"Volume kerucut berjari-jari 6 cm dan tinggi 9 cm adalah...",36π cm³,72π cm³,108π cm³,162π cm³,C,"Volume = 1/3 × π × 6² × 9 = 108π cm³."
+Sulit,"Luas permukaan bola berjari-jari 5 cm adalah...",25π cm²,50π cm²,100π cm²,125π cm²,C,"Luas permukaan bola = 4πr² = 4π × 25 = 100π cm²."
+Sulit,"Jika log₂(x - 1) + log₂(x + 1) = 3, nilai x yang memenuhi adalah...",2,3,4,5,B,"Domainnya x > 1. Gabungkan log: log₂(x² - 1) = 3, sehingga x² = 9 dan x = 3."
+Sulit,"Himpunan penyelesaian pertidaksamaan x² - 5x + 6 > 0 adalah...",x < 2 atau x > 3,2 < x < 3,x < 3,x > 2,A,"Faktorkan menjadi (x - 2)(x - 3) > 0. Hasilnya x < 2 atau x > 3."
+Sulit,"Nilai dari (1 + i)⁴ adalah...",-4,-2,2,4,A,"(1 + i)² = 2i, sehingga (1 + i)⁴ = (2i)² = -4."
+Sulit,"Jika 4ˣ - 5 × 2ˣ + 4 = 0, jumlah nilai x yang memenuhi adalah...",0,1,2,4,C,"Misalkan y = 2ˣ. Maka y² - 5y + 4 = 0, sehingga y = 1 atau 4 dan x = 0 atau 2. Jumlahnya 2."
+Sulit,"Akar-akar persamaan 2x² - 5x - 3 = 0 adalah a dan b. Nilai a² + b² adalah...",31/4,35/4,37/4,41/4,C,"a + b = 5/2 dan ab = -3/2. Maka a² + b² = (5/2)² - 2(-3/2) = 37/4."
+Sulit,"Hasil kali titik vektor (2, -1, 3) dan (1, 4, -2) adalah...",-8,-4,4,8,A,"Hasil kali titik = 2 × 1 + (-1) × 4 + 3 × (-2) = -8."
+Sulit,"Empat keping uang logam dilempar bersamaan. Peluang muncul sedikitnya satu sisi gambar adalah...",15/16,7/8,3/4,1/2,A,"Peluang komplemen, yaitu tidak ada gambar, adalah (1/2)⁴ = 1/16. Jadi peluangnya 1 - 1/16 = 15/16."
